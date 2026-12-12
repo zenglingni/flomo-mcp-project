@@ -1,0 +1,17 @@
+# 依赖目录
+node_modules/
+
+# 编译产物（一般不建议提交，由 CI/CD 或使用者自行 build）
+build/
+
+# 环境变量与敏感信息
+.env
+.env.local
+
+# macOS 系统文件
+.DS_Store
+
+# 日志
+*.log
+npm-debug.log*
+
